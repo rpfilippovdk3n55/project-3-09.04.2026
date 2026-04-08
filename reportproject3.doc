@@ -1,0 +1,139 @@
+﻿
+      <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+      <head>
+        <meta charset='utf-8'>
+        <title>Converted from Markdown</title>
+        <!--[if gte mso 9]>
+        <xml>
+          <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotPromptForConvert/>
+            <w:DoNotShowInsertAsIcon/>
+          </w:WordDocument>
+        </xml>
+        <![endif]-->
+        <style>
+          @page {
+            size: A4;
+            margin: 2.54cm;
+          }
+          body { 
+            font-family: 'Times New Roman', serif; 
+            font-size: 12pt;
+            line-height: 1.5; 
+            margin: 0;
+            padding: 0;
+            color: #000;
+          }
+          h1 { font-size: 18pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h2 { font-size: 16pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h3 { font-size: 14pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          p { margin: 6pt 0; }
+          code { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 2pt;
+            border: 1pt solid #ddd;
+          }
+          pre { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 6pt;
+            border: 1pt solid #ddd;
+            margin: 6pt 0;
+            white-space: pre-wrap;
+          }
+          blockquote { 
+            border-left: 3pt solid #ccc;
+            margin: 6pt 0;
+            padding-left: 12pt;
+            font-style: italic;
+          }
+          table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 6pt 0;
+          }
+          th, td {
+            border: 1pt solid #000;
+            padding: 3pt 6pt;
+            text-align: left;
+          }
+          th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+          }
+          ul, ol {
+            margin: 6pt 0;
+            padding-left: 24pt;
+          }
+          li {
+            margin: 3pt 0;
+          }
+        </style>
+      </head>
+      <body>
+        <p>Индивидуальный проект №3: Сравнение языков разметки
+Студент: Филиппов Рудольф 
+Дата: 9 апреля 2026 г.
+Тип документа: Отчёт + презентация</p>
+<ol>
+<li>Список достижений за проект
+Разработана структура сравнения 3 языков разметки (LaTeX, Markdown, lightweight).</li>
+</ol>
+<p>Создан шаблон отчёта в Markdown.</p>
+<p>Выполнен анализ применимости языков для разных задач.</p>
+<p>Подготовлена презентация из 6 слайдов.</p>
+<ol start="2">
+<li>Навыки (Skills), полученные/укреплённые
+Работа с системами контроля версий (Git).</li>
+</ol>
+<p>Написание технической документации в Markdown.</p>
+<p>Базовые команды LaTeX: формулы, таблицы, библиография.</p>
+<p>Оценка производительности языков разметки.</p>
+<p>Структурирование текста для устного доклада.</p>
+<ol start="3">
+<li>Опыт (Experience)
+Сравнительный анализ:
+LaTeX — для научных статей (сложные формулы, cross‑ref).
+Markdown — для README, постов, быстрых заметок.
+AsciiDoc / reST — для технической документации (Diátaxis).</li>
+</ol>
+<p>Практическое задание:
+Сверстал одну и ту же страницу в LaTeX и Markdown, замерил время (15 мин vs 3 мин).</p>
+<p>Интеграция:
+Настроил конвертацию .md → .pdf через pandoc.</p>
+<ol start="4">
+<li>Достижения (Accomplishments) в рамках проекта
+Оптимизировал шаблон отчёта: теперь сборка документа занимает &lt; 1 секунды.</li>
+</ol>
+<p>Написал небольшой скрипт для подсчёта статистики (кол‑во заголовков, формул, ссылок).</p>
+<p>Получил обратную связь от трёх сокурсников — документ признан понятным.</p>
+<p>Пост по прошедшей неделе (шаблон для соцсетей / блога)
+31 марта – 6 апреля 2026: неделя языков разметки
+За 7 дней я:
+Изучил разницу между LaTeX, Markdown и AsciiDoc.
+Сделал конвертер заметок из .txt в .md.
+Подготовил черновик мини‑курса «Markdown для всех».
+Результат: проект №3 принят без доработок.
+#языкиразметки #markdown #latex #индивидуальныйпроект</p>
+<p>Пост на тему: «Легковесные языки разметки. LaTeX. Markdown»
+Почему Markdown победил в 2026 году (и когда всё ещё нужен LaTeX)
+Markdown (легковесный):</p>
+<p>Учится за 10 минут.</p>
+<p>Читается даже в сыром виде.</p>
+<p>Идеален для: чатов, README, блогов, документации к API.</p>
+<p>Минус: нет сложной автоматической нумерации формул/рисунков.</p>
+<p>LaTeX (тяжёлый):</p>
+<p>Профессиональная вёрстка статей, книг, презентаций (beamer).</p>
+<p>Библиография (BibTeX), перекрёстные ссылки, математика высшего уровня.</p>
+<p>Минус: порог входа выше, компиляция дольше.</p>
+<p>Что выбрать для отчёта по проекту №3?
+→ Текст + простые таблицы → Markdown (быстро, наглядно).
+→ Много формул, требований к журналу → LaTeX.</p>
+<p>Мой итог: Владею обоими. Для черновиков и ежедневных задач — Markdown, для финальных научных работ — LaTeX.</p>
+
+      </body>
+      </html>
+    
